@@ -1,0 +1,128 @@
+[
+  {
+    "op": "set_tempo",
+    "bpm": 96
+  },
+  {
+    "op": "define_track",
+    "name": "pulse",
+    "instrument": "square"
+  },
+  {
+    "op": "define_track",
+    "name": "pad",
+    "instrument": "triangle"
+  },
+  {
+    "op": "set_track_fx",
+    "track": "pulse",
+    "gain": -20.0,
+    "pan": -0.15,
+    "reverb": 0.15,
+    "env": "gate"
+  },
+  {
+    "op": "set_track_fx",
+    "track": "pad",
+    "gain": -24.0,
+    "pan": 0.2,
+    "reverb": 0.35,
+    "env": "swell"
+  },
+  {
+    "op": "add_note",
+    "track": "pulse",
+    "pitch": 48,
+    "t_beats": 0.0,
+    "dur_beats": 0.5,
+    "velocity": 70
+  },
+  {
+    "op": "add_note",
+    "track": "pulse",
+    "pitch": 55,
+    "t_beats": 1.0,
+    "dur_beats": 0.5,
+    "velocity": 65
+  },
+  {
+    "op": "add_note",
+    "track": "pulse",
+    "pitch": 51,
+    "t_beats": 2.0,
+    "dur_beats": 0.5,
+    "velocity": 70
+  },
+  {
+    "op": "add_note",
+    "track": "pulse",
+    "pitch": 46,
+    "t_beats": 3.0,
+    "dur_beats": 0.5,
+    "velocity": 65
+  },
+  {
+    "op": "add_note",
+    "track": "pulse",
+    "pitch": 48,
+    "t_beats": 4.0,
+    "dur_beats": 0.5,
+    "velocity": 70
+  },
+  {
+    "op": "add_note",
+    "track": "pulse",
+    "pitch": 55,
+    "t_beats": 5.0,
+    "dur_beats": 0.5,
+    "velocity": 65
+  },
+  {
+    "op": "add_note",
+    "track": "pulse",
+    "pitch": 53,
+    "t_beats": 6.0,
+    "dur_beats": 0.5,
+    "velocity": 70
+  },
+  {
+    "op": "add_note",
+    "track": "pulse",
+    "pitch": 50,
+    "t_beats": 7.0,
+    "dur_beats": 0.5,
+    "velocity": 65
+  },
+  {
+    "op": "add_note",
+    "track": "pad",
+    "pitch": 60,
+    "t_beats": 0.0,
+    "dur_beats": 4.0,
+    "velocity": 45
+  },
+  {
+    "op": "add_note",
+    "track": "pad",
+    "pitch": 63,
+    "t_beats": 0.0,
+    "dur_beats": 4.0,
+    "velocity": 40
+  },
+  {
+    "op": "add_note",
+    "track": "pad",
+    "pitch": 58,
+    "t_beats": 4.0,
+    "dur_beats": 4.0,
+    "velocity": 45
+  },
+  {
+    "op": "add_note",
+    "track": "pad",
+    "pitch": 62,
+    "t_beats": 4.0,
+    "dur_beats": 4.0,
+    "velocity": 40
+  }
+]

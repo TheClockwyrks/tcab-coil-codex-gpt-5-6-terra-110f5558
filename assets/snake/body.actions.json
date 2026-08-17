@@ -1,0 +1,34 @@
+[
+  {
+    "op": "fill_rect",
+    "x": 1,
+    "y": 7,
+    "width": 30,
+    "height": 18,
+    "color": "#2fd07aff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 3,
+    "y": 5,
+    "width": 26,
+    "height": 22,
+    "color": "#2fd07aff"
+  },
+  {
+    "op": "fill_rect",
+    "x": 4,
+    "y": 8,
+    "width": 24,
+    "height": 3,
+    "color": "#7bf6a4ff"
+  },
+  {
+    "op": "line",
+    "x0": 3,
+    "y0": 26,
+    "x1": 28,
+    "y1": 26,
+    "color": "#16734cff"
+  }
+]

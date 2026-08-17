@@ -1,0 +1,27 @@
+[
+  {
+    "op": "add_voice",
+    "name": "chime",
+    "wave": "triangle",
+    "freq": 740.0,
+    "gain": -11.0,
+    "pan": 0.0,
+    "start_ms": 0.0,
+    "dur_ms": 260.0
+  },
+  {
+    "op": "set_envelope",
+    "voice": "chime",
+    "attack_ms": null,
+    "decay_ms": null,
+    "sustain": null,
+    "release_ms": null,
+    "env": "pluck"
+  },
+  {
+    "op": "add_arpeggio",
+    "voice": "chime",
+    "rate_hz": 14.0,
+    "depth_semitones": 7.0
+  }
+]
